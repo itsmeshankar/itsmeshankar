@@ -6,7 +6,7 @@ I'm a Full-Stack Developer with 5+ years of experience designing and developing 
 
 I enjoy turning business requirements into practical, reliable and user-friendly applications — from frontend experiences to backend architecture and database design.
 
-Currently building and showcasing practical web solutions at **[Codanexus](https://codanexus.com)**.
+Currently building and showcasing practical web solutions at **[Softmandu](https://softmandu.com.np)**.
 
 ---
 
